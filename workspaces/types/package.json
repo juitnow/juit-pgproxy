@@ -1,6 +1,6 @@
 {
   "name": "@juit/pgproxy-types",
-  "version": "1.5.12",
+  "version": "1.5.13",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -44,7 +44,7 @@
   ],
   "dependencies": {
     "postgres-date": "^2.1.0",
-    "postgres-interval": "^4.1.0",
+    "postgres-interval": "^4.1.1",
     "postgres-range": "^1.1.4"
   }
 }
