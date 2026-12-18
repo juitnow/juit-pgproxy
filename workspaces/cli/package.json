@@ -1,6 +1,6 @@
 {
   "name": "@juit/pgproxy-cli",
-  "version": "1.5.13",
+  "version": "1.5.14",
   "bin": {
     "pgproxy-server": "dist/cli.mjs"
   },
@@ -23,11 +23,11 @@
   },
   "homepage": "https://github.com/juitnow/juit-pgproxy#readme",
   "dependencies": {
-    "@juit/pgproxy-server": "1.5.13",
+    "@juit/pgproxy-server": "1.5.14",
     "dotenv": "^18.0.10",
     "ini": "^7.0.0",
-    "justus": "^0.6.10",
-    "yargs-parser": "^22.0.0"
+    "justus": "^0.6.12",
+    "yargs-parser": "^22.0.1"
   },
   "directories": {
     "test": "test"
